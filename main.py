@@ -95,8 +95,8 @@ def scramble_list_with_key(base_list, key_value):
 
 key = KEY('super secret password')
 
-texto = 'johndoe@gmail.com|netflixStrongPassword123'
-texto_cripto = encrypt(texto, key)
-print(texto_cripto)
+content = 'johndoe@gmail.com|netflixStrongPassword123'
+encrypted_content = encrypt(content, key)
+print(encrypted_content)
 
-print(decrypt(texto_cripto, key))
+print(decrypt(encrypted_content, key))
