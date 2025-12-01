@@ -53,6 +53,6 @@ Performs multi-round deterministic shuffling using every digit of the key.
 ```python
 key = KEY('secret password')
 content = 'my netflix password is: strongP@s$'
-texto_cripto = encrypt(texto, key)
-print(texto_cripto)
-print(decrypt(texto_cripto, key))
+encypted_content = encrypt(content, key)
+print(encypted_content)
+print(decrypt(encypted_content, key))
