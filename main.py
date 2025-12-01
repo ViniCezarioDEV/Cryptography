@@ -78,14 +78,11 @@ def decrypt(text, key):
 
 
 def scramble_list_with_key(base_list, key_value):
-    """Embaralha a lista usando a chave como semente"""
     scrambled = base_list.copy()
 
-    # Converter a chave em string para usar todos os dígitos
     key_str = str(key_value)
 
-    # Usar cada dígito da chave para fazer trocas
-    for round_num in range(121):  # 10 rodadas de embaralhamento
+    for round_num in range(121):
         for i, digit in enumerate(key_str):
             digit_int = int(digit) if digit.isdigit() else ord(digit)
             pos1 = (digit_int + i + round_num) % len(scrambled)
@@ -96,12 +93,10 @@ def scramble_list_with_key(base_list, key_value):
     return scrambled
 
 
-key = KEY('bbbb')
-print(key)
+key = KEY('super secret password')
 
-texto = 'essa é a minha senha forte'
+texto = 'johndoe@gmail.com|netflixStrongPassword123'
 texto_cripto = encrypt(texto, key)
 print(texto_cripto)
-
 
 print(decrypt(texto_cripto, key))
